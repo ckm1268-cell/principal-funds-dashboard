@@ -18,7 +18,7 @@
 
   <section class="tab-panel active" id="panel-today">
     <div class="daybadge daybadge-today">Today</div>
-    <div class="subtitle" id="subtitle-today">Published NAV as of 21 Dec 2026 · checked 23 Dec 2026, 2:42 PM MYT</div>
+    <div class="subtitle" id="subtitle-today">Published NAV as of 22 Dec 2026 · checked 24 Dec 2026, 2:53 PM MYT</div>
     <div class="cards">
       <div class="card"><div class="label">LYN Funds — value</div><div class="value" id="lynValue-today">—</div></div>
       <div class="card"><div class="label">LYN Funds — gain/loss vs original</div><div class="value" id="lynChange-today">—</div></div>
@@ -45,7 +45,7 @@
 
   <section class="tab-panel" id="panel-yesterday">
     <div class="daybadge daybadge-yesterday">Yesterday</div>
-    <div class="subtitle" id="subtitle-yesterday">Published NAV as of 18 Dec 2026 · checked 22 Dec 2026, 2:42 PM MYT</div>
+    <div class="subtitle" id="subtitle-yesterday">Published NAV as of 21 Dec 2026 · checked 23 Dec 2026, 2:53 PM MYT</div>
     <div class="cards">
       <div class="card"><div class="label">LYN Funds — value</div><div class="value" id="lynValue-yesterday">—</div></div>
       <div class="card"><div class="label">LYN Funds — gain/loss vs original</div><div class="value" id="lynChange-yesterday">—</div></div>
@@ -71,7 +71,7 @@
 
   <section class="tab-panel" id="panel-2days">
     <div class="daybadge daybadge-2days">2 Days Ago</div>
-    <div class="subtitle" id="subtitle-2days">Published NAV as of 17 Dec 2026 · checked 21 Dec 2026, 2:42 PM MYT</div>
+    <div class="subtitle" id="subtitle-2days">Published NAV as of 18 Dec 2026 · checked 22 Dec 2026, 2:53 PM MYT</div>
     <div class="cards">
       <div class="card"><div class="label">LYN Funds — value</div><div class="value" id="lynValue-2days">—</div></div>
       <div class="card"><div class="label">LYN Funds — gain/loss vs original</div><div class="value" id="lynChange-2days">—</div></div>
@@ -214,17 +214,17 @@ function showTab(id, btn) {
 // Regenerated automatically each weekday run from live principal.com.my NAV
 // history for all tracked funds (see daily_pipeline.py update_dashboard_html).
 const realHistory = {
-  islamic: [["01-12",0.7780],["02-12",0.7838],["03-12",0.8048],["04-12",0.7781],["07-12",0.7601],["08-12",0.7607],["09-12",0.7456],["10-12",0.7549],["11-12",0.7247],["14-12",0.7311],["15-12",0.7173],["16-12",0.7240],["17-12",0.7455],["18-12",0.7447],["21-12",0.7628]],
-  dali: [["01-12",0.6728],["02-12",0.6767],["03-12",0.6888],["04-12",0.6736],["07-12",0.6635],["08-12",0.6616],["09-12",0.6536],["10-12",0.6597],["11-12",0.6425],["14-12",0.6438],["15-12",0.6344],["16-12",0.6371],["17-12",0.6486],["18-12",0.6483],["21-12",0.6578]],
-  greaterChina: [["01-12",1.0966],["02-12",1.0957],["03-12",1.0959],["04-12",1.0870],["07-12",1.0591],["08-12",1.0601],["09-12",1.0594],["10-12",1.0587],["11-12",1.0449],["14-12",1.0483],["15-12",1.0273],["16-12",1.0391],["17-12",1.0604],["18-12",1.0618],["21-12",1.0773]],
-  malaysiaTitans: [["01-12",1.6200],["02-12",1.6296],["03-12",1.6392],["04-12",1.6107],["07-12",1.5928],["08-12",1.5766],["09-12",1.5738],["10-12",1.5709],["11-12",1.5547],["14-12",1.5541],["15-12",1.5498],["16-12",1.5502],["17-12",1.5542],["18-12",1.5457],["21-12",1.5236]]
+  islamic: [["02-12",0.7838],["03-12",0.8048],["04-12",0.7781],["07-12",0.7601],["08-12",0.7607],["09-12",0.7456],["10-12",0.7549],["11-12",0.7247],["14-12",0.7311],["15-12",0.7173],["16-12",0.7240],["17-12",0.7455],["18-12",0.7447],["21-12",0.7628],["22-12",0.7390]],
+  dali: [["02-12",0.6767],["03-12",0.6888],["04-12",0.6736],["07-12",0.6635],["08-12",0.6616],["09-12",0.6536],["10-12",0.6597],["11-12",0.6425],["14-12",0.6438],["15-12",0.6344],["16-12",0.6371],["17-12",0.6486],["18-12",0.6483],["21-12",0.6578],["22-12",0.6468]],
+  greaterChina: [["02-12",1.0957],["03-12",1.0959],["04-12",1.0870],["07-12",1.0591],["08-12",1.0601],["09-12",1.0594],["10-12",1.0587],["11-12",1.0449],["14-12",1.0483],["15-12",1.0273],["16-12",1.0391],["17-12",1.0604],["18-12",1.0618],["21-12",1.0773],["22-12",1.0527]],
+  malaysiaTitans: [["02-12",1.6296],["03-12",1.6392],["04-12",1.6107],["07-12",1.5928],["08-12",1.5766],["09-12",1.5738],["10-12",1.5709],["11-12",1.5547],["14-12",1.5541],["15-12",1.5498],["16-12",1.5502],["17-12",1.5542],["18-12",1.5457],["21-12",1.5236],["22-12",1.5167]]
 };
 function fundsSnapshot() {
   return [
-    { name: "Principal Islamic Asia Pacific Dynamic Equity Fund", isin: "MYU1000AA007", category: "LYN Funds", units: 74474.83, originalInvested: 74832.31, nav: 0.7628, dailyChangePct: 2.43, history: realHistory.islamic },
-    { name: "Principal DALI Asia Pacific Equity Growth Fund", isin: "MYU1000BD009", category: "LYN Funds", units: 76816.72, originalInvested: 71439.55, nav: 0.6578, dailyChangePct: 1.47, history: realHistory.dali },
-    { name: "Principal Greater China Equity Fund (Class MYR)", isin: "MYU1000CB001", category: "LYN Funds", units: 42026.2, originalInvested: 53343.86, nav: 1.0773, dailyChangePct: 1.46, history: realHistory.greaterChina },
-    { name: "Principal Malaysia Titans Fund (Class MYR)", isin: "N/A", category: "CKM Funds", units: 9010.18, originalInvested: 16162.46, nav: 1.5236, dailyChangePct: -1.43, history: realHistory.malaysiaTitans }
+    { name: "Principal Islamic Asia Pacific Dynamic Equity Fund", isin: "MYU1000AA007", category: "LYN Funds", units: 74474.83, originalInvested: 74832.31, nav: 0.7390, dailyChangePct: -3.12, history: realHistory.islamic },
+    { name: "Principal DALI Asia Pacific Equity Growth Fund", isin: "MYU1000BD009", category: "LYN Funds", units: 76816.72, originalInvested: 71439.55, nav: 0.6468, dailyChangePct: -1.67, history: realHistory.dali },
+    { name: "Principal Greater China Equity Fund (Class MYR)", isin: "MYU1000CB001", category: "LYN Funds", units: 42026.2, originalInvested: 53343.86, nav: 1.0527, dailyChangePct: -2.28, history: realHistory.greaterChina },
+    { name: "Principal Malaysia Titans Fund (Class MYR)", isin: "N/A", category: "CKM Funds", units: 9010.18, originalInvested: 16162.46, nav: 1.5167, dailyChangePct: -0.45, history: realHistory.malaysiaTitans }
   ];
 }
 function snapshotAtOffset(offset) {
@@ -541,6 +541,6 @@ window.addEventListener("resize", () => {
   document.querySelectorAll(".tab-panel").forEach(p => { if (!p.classList.contains("active")) return; });
 });
 </script>
-<div id="last-updated" style="text-align:center;font-size:11px;color:#a8a8a4;padding-bottom:16px;">Auto-updated by GitHub Actions · last run 23 Dec 2026, 2:42 PM (Asia/Kuala_Lumpur)</div>
+<div id="last-updated" style="text-align:center;font-size:11px;color:#a8a8a4;padding-bottom:16px;">Auto-updated by GitHub Actions · last run 24 Dec 2026, 2:53 PM (Asia/Kuala_Lumpur)</div>
 </body>
 </html>
